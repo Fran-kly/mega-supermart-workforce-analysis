@@ -41,9 +41,8 @@ The project was completed as part of the RDAMP data analytics programme using a 
 The analysis uses a single-year dataset and cannot establish the causes of absenteeism, predict individual employee behaviour or determine whether a store is understaffed.
 
 ## Project Files
-- `analysis/` – Python analysis notebook.
-- `reports/` – Final PDF report.
-- `docs/` – Reproduction instructions.
+- `workforce.ipynb` – Python analysis notebook.
+- `workforce & absenteeism exploratory data analysis.pdf` – Final analysis report.
 
 ## Author
 Franklyn Chigozirim Ngurukwem
